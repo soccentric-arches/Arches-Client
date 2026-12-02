@@ -6,7 +6,7 @@
 # Both native and Docker builds mount the parent Arches/ directory so that
 # ../Arches-HAL/{src,protos} resolve inside the build tree.
 
-.DEFAULT_GOAL := help
+.DEFAULT_GOAL := all
 
 .PHONY: all build clean test lint format cppcheck doc help
 .PHONY: docker-build docker-configure docker-clean docker-shell docker-install docker-image docker-test
