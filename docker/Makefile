@@ -1,4 +1,4 @@
-IMAGE_NAME ?= arches
+IMAGE_NAME ?= arches-client
 
 .PHONY: build run clean delete-images
 
